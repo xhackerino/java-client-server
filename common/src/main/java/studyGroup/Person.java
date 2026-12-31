@@ -3,24 +3,24 @@ package studyGroup;
 import java.io.Serializable;
 
 /**
- * Класс Person
+ * The admin of a study group.
  */
 public class Person implements Serializable {
 
     private static final long serialVersionUID = 7895807501343981770L;
 
-    private final String name; //Поле не может быть null, Строка не может быть пустой
-    private final String passportID; //Поле не может быть null
-    private final Color eyeColor; //Поле не может быть null
-    private final Country nationality; //Поле может быть null
+    private final String name; //Not null, not empty
+    private final String passportID; //Not null
+    private final Color eyeColor; //Not null
+    private final Country nationality; //May be null
 
     /**
-     * Конструктор класса Person.
+     * Person constructor.
      *
-     * @param name        имя. Не может быть null, строка не пустая
-     * @param passportID  Номер паспорта. Не может быть null
-     * @param eyeColor    Цвет глаз. Не может быть null
-     * @param nationality Национальность. Не может быть null
+     * @param name        Name. Not null, not empty
+     * @param passportID  Passport number. Not null
+     * @param eyeColor    Eye color. Not null
+     * @param nationality Nationality. Not null
      */
     public Person(String name, String passportID, Color eyeColor, Country nationality) {
         this.name = name;

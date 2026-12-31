@@ -8,7 +8,7 @@ import exception.CommandException;
 import manager.CollectionManager;
 
 /**
- * Команда 'remove_by_id'. Удаляет элемент из коллекции по его id.
+ * The 'remove_by_id' command. Removes an element by its id.
  */
 public class RemoveByIdCommand implements Command {
     CollectionManager collectionManager;

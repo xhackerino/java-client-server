@@ -12,7 +12,7 @@ import static manager.ConsoleManager.print;
 import static manager.ConsoleManager.printError;
 
 /**
- * Класс для работы с файлами
+ * Reads and writes files.
  */
 public class FileManager {
     private final String fileName;
@@ -20,9 +20,9 @@ public class FileManager {
     private static ArrayList<String> keys;
 
     /**
-     * Метод для получения имени файла
+     * Sets the name of the file to work with.
      *
-     * @param fileName имя файла
+     * @param fileName name of the file
      */
     public FileManager(String fileName) {
         this.fileName = fileName;
@@ -44,9 +44,9 @@ public class FileManager {
     }
 
     /**
-     * Метод для записи коллекции в файл
+     * Writes the collection to the file.
      *
-     * @param stack коллекция
+     * @param stack the collection
      */
     public void WriteCollection(Stack<StudyGroup> stack) {
         if (fileName == null) {
@@ -67,9 +67,9 @@ public class FileManager {
     }
 
     /**
-     * Метод для считывания коллекции из файла
+     * Reads the collection from the file.
      *
-     * @return коллекция
+     * @return the collection
      */
     public Stack<StudyGroup> ReadCollection() {
         if (fileName == null) {
@@ -185,10 +185,10 @@ public class FileManager {
     }
 
     /**
-     * Метод для выбора поля из коллекции
+     * Picks a field of the collection.
      *
-     * @param i номер поля
-     * @return номер поля
+     * @param i number of the field
+     * @return number of the field
      */
     private static int Chooser(int i) {
         switch (fields.get(i)) {

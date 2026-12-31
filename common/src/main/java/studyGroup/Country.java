@@ -1,7 +1,7 @@
 package studyGroup;
 
 /**
- * Country класс.
+ * Countries.
  */
 public enum Country {
     UNITED_KINGDOM,

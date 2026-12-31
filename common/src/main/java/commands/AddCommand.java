@@ -7,14 +7,14 @@ import exception.CommandException;
 import manager.CollectionManager;
 
 /**
- * Команда 'add'. Добавляет новый элемент в коллекцию.
+ * The 'add' command. Adds a new element to the collection.
  */
 public class AddCommand implements Command {
     private final CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
-     * @param collectionManager менеджер коллекции.
+     * Command constructor.
+     * @param collectionManager the collection manager.
      */
     public AddCommand(CollectionManager collectionManager) {
         this.collectionManager = collectionManager;

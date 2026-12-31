@@ -7,14 +7,14 @@ import exception.CommandException;
 import manager.CollectionManager;
 
 /**
- * Команда 'remove_last'. Удаляет последний элемент из коллекции.
+ * The 'remove_last' command. Removes the last element.
  */
 public class RemoveLast implements Command {
     CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
-     * @param cm менеджер коллекции.
+     * Command constructor.
+     * @param cm the collection manager.
      */
     public RemoveLast(CollectionManager cm){
         this.collectionManager = cm;

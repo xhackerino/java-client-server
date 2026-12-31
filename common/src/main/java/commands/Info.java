@@ -9,15 +9,15 @@ import manager.CollectionManager;
 import java.time.ZonedDateTime;
 
 /**
- * Команда 'info'. Выводит информацию о коллекции.
+ * The 'info' command. Prints information about the collection.
  */
 public class Info implements Command {
     private final CollectionManager collectionManager;
     private final ZonedDateTime currTime;
 
     /**
-     * Конструктор команды.
-     * @param collectionManager менеджер коллекции.
+     * Command constructor.
+     * @param collectionManager the collection manager.
      */
     public Info(CollectionManager collectionManager) {
         this.collectionManager = collectionManager;

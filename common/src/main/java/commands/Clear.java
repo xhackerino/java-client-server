@@ -7,15 +7,15 @@ import exception.CommandException;
 import manager.CollectionManager;
 
 /**
- * Команда 'clear'. Очищает коллекцию.
+ * The 'clear' command. Empties the collection.
  */
 public class Clear implements Command {
     private final CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
+     * Command constructor.
      *
-     * @param cm менеджер коллекции.
+     * @param cm the collection manager.
      */
     public Clear(CollectionManager cm) {
         this.collectionManager = cm;

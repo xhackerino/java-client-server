@@ -1,7 +1,7 @@
 package studyGroup;
 
 /**
- * Semester класс.
+ * Semesters.
  */
 public enum Semester {
     FIRST,

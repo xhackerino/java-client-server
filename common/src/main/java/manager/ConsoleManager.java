@@ -8,39 +8,39 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 /**
- * Менеджер консоли
+ * Reads from and writes to the console.
  */
 public class ConsoleManager {
     private Scanner scanner;
 
     /**
-     * Ввод данных
-     * @param scanner Сканер для ввода
+     * Reads the input
+     * @param scanner scanner for the input
      */
     public ConsoleManager(Scanner scanner) {
         this.scanner = scanner;
     }
 
     /**
-     * Вывод на экран
-     * @param message Сообщение
+     * Prints to the screen
+     * @param message message
      */
     public static void print(String message) {
         System.out.println(message);
     }
 
     /**
-     * Вывод на экран
-     * @param message Сообщение об ошибке
+     * Prints to the screen
+     * @param message error message
      */
     public static void printError(String message) {
         System.out.println("Error: " + message);
     }
 
     /**
-     * Аскер для нового элемента
-     * @param Id идентификатор
-     * @return Новый элемент
+     * Asks for the fields of a new element
+     * @param Id id
+     * @return the new element
      */
     public StudyGroup askGroup(Long Id, String owner) {
         String name = parseString("Enter group name:");

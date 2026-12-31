@@ -191,8 +191,7 @@ public class Client {
                 }
 
             } catch (NoSuchElementException e) {
-                System.err.println("What are you doing? Stop that! Don't Ctrl+D my program, you are not good..." + "\n" +
-                        "Restart the program and be polite.");
+                System.err.println("Input was closed. Restart the program.");
                 break;
             } catch (Exception e) {
                 e.printStackTrace();

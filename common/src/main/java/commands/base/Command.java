@@ -3,27 +3,27 @@ package commands.base;
 import exception.CommandException;
 
 /**
- * интерфейс с объявленными методами, присущие всем командам
+ * Methods that every command has.
  */
 public interface Command {
     /**
-     * имя команды
-     * @return name имя команды
+     * name of the command
+     * @return name name of the command
      */
     String getName();
 
     /**
-     * Описание команды
-     * @return Description описание команды
+     * Description of the command
+     * @return Description description of the command
      */
     String getDescription();
 
     boolean isAuthorizationNeeded();
 
     /**
-     * Execute команду
-     * @return Завершена или не завершена
-     * @throws CommandException в случае ошибки выполнения команды.
+     * Runs the command
+     * @return whether it has finished
+     * @throws CommandException if the command fails.
      */
     CommandResult execute(String[] args, User user, String ... additionalInput) throws CommandException;
 }

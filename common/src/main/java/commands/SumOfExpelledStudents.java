@@ -8,14 +8,14 @@ import manager.CollectionManager;
 
 
 /**
- * Команда 'sum_of_expelled_students'. Выводит сумму значений поля expelledStudents для всех элементов коллекции.
+ * The 'sum_of_expelled_students' command. Prints the sum of expelledStudents over the whole collection.
  */
 public class SumOfExpelledStudents implements Command {
     CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
-     * @param collectionManager менеджер коллекции.
+     * Command constructor.
+     * @param collectionManager the collection manager.
      */
     public SumOfExpelledStudents(CollectionManager collectionManager) {
         this.collectionManager = collectionManager;

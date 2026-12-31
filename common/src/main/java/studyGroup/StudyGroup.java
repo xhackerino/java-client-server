@@ -6,34 +6,34 @@ import java.io.Serializable;
 import java.time.ZonedDateTime;
 
 /**
- * Главный элемент коллекции, описывает одну запись об учебной группе.
+ * The main element of the collection: one study group.
  */
 public class StudyGroup implements Comparable<StudyGroup>, Serializable {
 
     private static final long serialVersionUID = -4885580750134398770L;
 
-    private Long id; //Поле не может быть null, Значение поля должно быть больше 0, Значение этого поля должно быть уникальным, Значение этого поля должно генерироваться автоматически
+    private Long id; //Not null, greater than 0, unique, generated automatically
     private String owner;
-    private String name; //Поле не может быть null, Строка не может быть пустой
-    private Coordinates coordinates; //Поле не может быть null
-    private java.time.ZonedDateTime creationDate; //Поле не может быть null, Значение этого поля должно генерироваться автоматически
-    private long studentsCount; //Значение поля должно быть больше 0
-    private Long expelledStudents; //Значение поля должно быть больше 0, Поле может быть null
-    private FormOfEducation formOfEducation; //Поле может быть null
-    private Semester semesterEnum; //Поле не может быть null
-    private Person groupAdmin; //Поле не мо
+    private String name; //Not null, not empty
+    private Coordinates coordinates; //Not null
+    private java.time.ZonedDateTime creationDate; //Not null, generated automatically
+    private long studentsCount; //Greater than 0
+    private Long expelledStudents; //Greater than 0, may be null
+    private FormOfEducation formOfEducation; //May be null
+    private Semester semesterEnum; //Not null
+    private Person groupAdmin; //Not null
 
     /**
-     * @param id               ID. Не может быть null, Значение поля должно быть больше 0, Значение этого поля должно быть уникальным, Значение этого поля должно генерироваться автоматически
-     * @param owner            Владелец объекта
-     * @param name             Name. Не может быть null, Строка не может быть пустой
-     * @param coordinates      Coordinates. Не может быть null
-     * @param creationDate     Creation Date. Не может быть null, Значение этого поля должно генерироваться автоматически
-     * @param studentsCount    Students Count. Значение поля должно быть больше 0
-     * @param expelledStudents Expelled Students. Значение поля должно быть больше 0, Поле может быть null
-     * @param formOfEducation  Form of education. Поле может быть null
-     * @param semesterEnum     Number of semesters. Поле не может быть null
-     * @param groupAdmin       Admin of group. Поле не может быть null
+     * @param id               ID. Not null, greater than 0, unique, generated automatically
+     * @param owner            Owner of the element
+     * @param name             Name. Not null, not empty
+     * @param coordinates      Coordinates. Not null
+     * @param creationDate     Creation Date. Not null, generated automatically
+     * @param studentsCount    Students Count. Greater than 0
+     * @param expelledStudents Expelled Students. Greater than 0, may be null
+     * @param formOfEducation  Form of education. May be null
+     * @param semesterEnum     Number of semesters. Not null
+     * @param groupAdmin       Admin of group. Not null
      */
     public StudyGroup(Long id, String owner, String name, ZonedDateTime creationDate, long studentsCount, Long expelledStudents,
                       FormOfEducation formOfEducation, Semester semesterEnum, Person groupAdmin, Coordinates coordinates) {

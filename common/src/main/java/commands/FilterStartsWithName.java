@@ -7,14 +7,14 @@ import exception.CommandException;
 import manager.CollectionManager;
 
 /**
- * Команда 'filter_starts_with_name'. Выводит элементы коллекции, значение поля name которых начинается с заданной подстроки.
+ * The 'filter_starts_with_name' command. Prints the elements whose name starts with the given text.
  */
 public class FilterStartsWithName implements Command {
     CollectionManager collectionManager;
 
     /**
-     * Конструктор класса
-     * @param collectionManager объект CollectionManager
+     * Constructor
+     * @param collectionManager the collection manager
      */
 
     public FilterStartsWithName(CollectionManager collectionManager){

@@ -1,7 +1,7 @@
 package studyGroup;
 
 /**
- * Формы обучения.
+ * Forms of education.
  */
 public enum FormOfEducation {
     DISTANCE_EDUCATION,

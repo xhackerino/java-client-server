@@ -13,7 +13,7 @@ import java.util.Stack;
 
 
 /**
- * Класс, объект которого хранит в себе коллекцию и управляет ей.
+ * Stores the collection and manages it.
  */
 public class CollectionManagerImplServer implements CollectionManager {
     private final Stack<StudyGroup> studyGroup;
@@ -21,9 +21,9 @@ public class CollectionManagerImplServer implements CollectionManager {
     private final java.time.ZonedDateTime currTime;
 
     /**
-     * Конструктор класса CollectionManager
+     * CollectionManager constructor
      *
-     * @param fm объект класса FileManager
+     * @param fm the file manager
      */
 
     public CollectionManagerImplServer(FileManager fm) {
@@ -38,9 +38,9 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод для получения информации о коллекции.
+     * Returns information about the collection.
      *
-     * @return возвращает информацию о коллекции
+     * @return information about the collection
      */
     @Override
     public CommandResult getInfo() throws SQLException {
@@ -64,9 +64,9 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод для вывода коллекции в консоль.
+     * Prints the collection to the console.
      *
-     * @return возвращает коллекцию в консоль в виде строк
+     * @return the collection as text
      */
 
     @Override
@@ -88,15 +88,15 @@ public class CollectionManagerImplServer implements CollectionManager {
             sb.append("number of semester: ").append(rs.getString("semester")).append(", ");
             sb.append("admin name: ").append(rs.getString("adminname")).append(", ");
             sb.append("admin passport id: ").append(rs.getString("adminpassid")).append(", ");
-            sb.append("admin skin color: ").append(rs.getString("admineyecolor")).append(", ");
-            sb.append("admin hometown: ").append(rs.getString("adminnationality")).append("\n");
+            sb.append("admin eye color: ").append(rs.getString("admineyecolor")).append(", ");
+            sb.append("admin nationality: ").append(rs.getString("adminnationality")).append("\n");
         }
         con.close();
         return new CommandResult("==> This is your collection:" + "\n" + sb);
     }
 
     /**
-     * Метод для добавления элемента в коллекцию.
+     * Adds an element to the collection.
      */
 
     @Override
@@ -122,9 +122,9 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод для генерации следующего id для нового элемента.
+     * Generates the id for a new element.
      *
-     * @return возвращает следующий идентификатор
+     * @return the next id
      */
 
     @Override
@@ -136,10 +136,10 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод для проверки соответствия ID.
+     * Checks whether an element with this id exists.
      *
-     * @param Id идентификатор
-     * @return возвращает true/false
+     * @param Id id
+     * @return true if it exists
      */
     @Override
     public boolean checkId(long Id) {
@@ -151,7 +151,7 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод для обновления значений элемента коллекции.
+     * Updates an element of the collection.
      */
     @Override
     public CommandResult updateElement(String owner, String... additionalInput) throws SQLException {
@@ -192,10 +192,10 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод для удаления элемента по ID.
+     * Removes an element by its id.
      *
      * @param owner
-     * @param id идентификатор
+     * @param id id
      */
 
     @Override
@@ -226,7 +226,7 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод очищающий коллекцию.
+     * Empties the collection.
      */
 
     @Override
@@ -239,7 +239,7 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод выхода из программы.
+     * Leaves the program.
      */
     @Override
     public CommandResult exit() {
@@ -247,10 +247,10 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод удаления элемента по индексу.
+     * Removes an element by its index.
      *
      * @param owner
-     * @param index индекс
+     * @param index index
      */
     @Override
     public CommandResult removeByIndex(String owner, int index) throws IllegalArgumentException {
@@ -271,8 +271,8 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод удаления последнего элемента коллекции.
-     * @param owner имя владельца
+     * Removes the last element of the collection.
+     * @param owner name of the owner
      */
     @Override
     public CommandResult removeLast(String owner) throws SQLException {
@@ -295,7 +295,7 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод удалить все элементы больше заданного
+     * Removes every element greater than the given one.
      */
 
     @Override
@@ -320,7 +320,7 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод подсчета суммы отчисленных студентов.
+     * Sums up the expelled students.
      */
     @Override
     public CommandResult sumOfExpelledStudents() throws SQLException {
@@ -342,9 +342,9 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод вывода элементов, значение поля name которых начинаются с заданной подстроки
+     * Prints the elements whose name starts with the given text.
      *
-     * @param name имя в поле name
+     * @param name text the name starts with
      */
 
     @Override
@@ -366,7 +366,7 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Метод вывода значений поля StudentsCount всех элементов в порядке возрастания
+     * Prints the elements ordered by studentsCount.
      */
 
     @Override
@@ -376,8 +376,7 @@ public class CollectionManagerImplServer implements CollectionManager {
         ResultSet rs = st.executeQuery();
         StringBuilder result = new StringBuilder();
         if (rs.next()) {
-            //todo missing 3rd
-            while (rs.next()) {
+            do {
                 result.append("ID: ").append(rs.getInt("id")).append(", ");
                 result.append("owner: ").append(rs.getString("owner")).append(", ");
                 result.append("group's name: ").append(rs.getString("name")).append(", ");
@@ -390,9 +389,9 @@ public class CollectionManagerImplServer implements CollectionManager {
                 result.append("number of semester: ").append(rs.getString("semester")).append(", ");
                 result.append("admin name: ").append(rs.getString("adminname")).append(", ");
                 result.append("admin passport id: ").append(rs.getString("adminpassid")).append(", ");
-                result.append("admin skin color: ").append(rs.getString("admineyecolor")).append(", ");
-                result.append("admin hometown: ").append(rs.getString("adminnationality")).append("\n");
-            }
+                result.append("admin eye color: ").append(rs.getString("admineyecolor")).append(", ");
+                result.append("admin nationality: ").append(rs.getString("adminnationality")).append("\n");
+            } while (rs.next());
         } else {
             con.close();
             return new CommandResult("==> Collection is empty <==");
@@ -402,11 +401,11 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Логин в базу данных
+     * Logs a user in
      *
-     * @param additionalInput логин и пароль
-     * @return логин и пароль
-     * @throws SQLException исключение при ошибке в базе данных
+     * @param additionalInput login and password
+     * @return login and password
+     * @throws SQLException if the database reports an error
      */
 
     @Override
@@ -434,12 +433,12 @@ public class CollectionManagerImplServer implements CollectionManager {
     }
 
     /**
-     * Регистрация пользователя в базе данных
+     * Registers a user in the database
      *
-     * @param additionalInput логин и пароль
-     * @return логин и пароль
-     * @throws IllegalArgumentException исключение при ошибке в базе данных
-     * @throws SQLException исключение при ошибке в базе данных
+     * @param additionalInput login and password
+     * @return login and password
+     * @throws IllegalArgumentException if the database reports an error
+     * @throws SQLException if the database reports an error
      */
 
     @Override

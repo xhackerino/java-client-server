@@ -8,14 +8,14 @@ import manager.CollectionManager;
 
 
 /**
- * Команда 'show'. Выводит на экран все элементы коллекции.
+ * The 'show' command. Prints every element of the collection.
  */
 public class Show implements Command {
     private final CollectionManager collectionManager;
 
     /**
-     * Конструктор команды 'show'.
-     * @param cm объект класса CollectionManager.
+     * Constructor of the 'show' command.
+     * @param cm the collection manager.
      */
     public Show(CollectionManager cm) {
         this.collectionManager = cm;

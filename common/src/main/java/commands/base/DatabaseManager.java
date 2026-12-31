@@ -13,7 +13,6 @@ public final class DatabaseManager {
 
     static {
         try {
-            //todo gitignore
             basicDS = new BasicDataSource();
             Properties properties = new Properties();
             InputStream inputStream = DatabaseManager.class.getResourceAsStream("/db.properties");

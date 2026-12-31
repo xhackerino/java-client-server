@@ -23,7 +23,7 @@ public class CollectionManagerImplClient implements CollectionManager {
     }
 
     /**
-     * входящие ограничения на ввод данных
+     * Input is validated on the client before it is sent.
      */
 
     @Override
@@ -90,7 +90,7 @@ public class CollectionManagerImplClient implements CollectionManager {
             additional.toArray(to);
             return new CommandResult("", to);
         } catch (NullPointerException e) {
-            System.err.println("What are you doing? Stop that! Don't Ctrl+D my program, you are not good..." + "\n" + "Restart the program and be polite.");
+            System.err.println("Input was closed. Restart the program.");
             System.exit(0);
             return new CommandResult("");
         }
@@ -156,7 +156,7 @@ public class CollectionManagerImplClient implements CollectionManager {
                 pass = scanner.nextLine();
             return new CommandResult("", name, DigestUtils.sha512Hex(pass));
         } catch (NullPointerException e) {
-            System.err.println("What are you doing? Stop that! Don't Ctrl+D my program, you are not good..." + "\n" + "Restart the program and be polite.");
+            System.err.println("Input was closed. Restart the program.");
             System.exit(0);
             return new CommandResult("");
         }
@@ -176,7 +176,7 @@ public class CollectionManagerImplClient implements CollectionManager {
                 pass = scanner.nextLine();
             return new CommandResult("", name, DigestUtils.sha512Hex(pass));
         } catch (NullPointerException e) {
-            System.err.println("What are you doing? Stop that! Don't Ctrl+D my program, you are not good..." + "\n" + "Restart the program and be polite.");
+            System.err.println("Input was closed. Restart the program.");
             System.exit(0);
             return new CommandResult("");
         }

@@ -8,14 +8,14 @@ import manager.CollectionManager;
 
 
 /**
- * Команда 'remove_greater'. Удаляет из коллекции все элементы, превышающие заданный.
+ * The 'remove_greater' command. Removes every element greater than the given one.
  */
 public class RemoveGreater implements Command {
     CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
-     * @param cm менеджер коллекции.
+     * Command constructor.
+     * @param cm the collection manager.
      */
     public RemoveGreater(CollectionManager cm) {
         this.collectionManager = cm;

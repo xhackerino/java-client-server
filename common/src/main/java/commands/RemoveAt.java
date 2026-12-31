@@ -9,15 +9,15 @@ import manager.CollectionManager;
 
 
 /**
- * Команда 'remove_at'. Удаляет элемент из коллекции по индексу.
+ * The 'remove_at' command. Removes an element by its index.
  */
 public class RemoveAt implements Command {
     private final CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
+     * Command constructor.
      *
-     * @param collectionManager объект класса CollectionManager.
+     * @param collectionManager the collection manager.
      */
     public RemoveAt(CollectionManager collectionManager) {
         this.collectionManager = collectionManager;

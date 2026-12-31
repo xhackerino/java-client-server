@@ -88,7 +88,7 @@ public class Server {
                         System.err.println("Wrong command. You can use only 'exit' command to stop server.");
                     }
                 } catch (NoSuchElementException e) {
-                    System.err.println("What are you doing? Stop that! Don't Ctrl+D my program, you are not good..." + "\n" + "Restart the program and be polite.");
+                    System.err.println("Input was closed. Restart the program.");
                 }
             }
         });

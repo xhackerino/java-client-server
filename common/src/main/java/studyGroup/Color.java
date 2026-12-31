@@ -1,7 +1,7 @@
 package studyGroup;
 
 /**
- * Цвета
+ * Colors
  */
 public enum Color {
     BLUE,

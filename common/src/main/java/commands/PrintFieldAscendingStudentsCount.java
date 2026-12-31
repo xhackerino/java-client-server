@@ -8,14 +8,14 @@ import manager.CollectionManager;
 
 
 /**
- * Команда 'print_field_ascending_students_count'. Выводит значения поля studentsCount всех элементов коллекции в порядке возрастания.
+ * The 'print_field_ascending_students_count' command. Prints the elements ordered by studentsCount.
  */
 public class PrintFieldAscendingStudentsCount implements Command {
     CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
-     * @param collectionManager менеджер коллекции.
+     * Command constructor.
+     * @param collectionManager the collection manager.
      */
     public PrintFieldAscendingStudentsCount(CollectionManager collectionManager) {
         this.collectionManager = collectionManager;

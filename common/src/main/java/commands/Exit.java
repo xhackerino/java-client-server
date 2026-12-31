@@ -7,14 +7,14 @@ import exception.CommandException;
 import manager.CollectionManager;
 
 /**
- * Команда 'exit'. Завершает выполнение программы.
+ * The 'exit' command. Ends the program.
  */
 public class Exit implements Command {
     CollectionManager collectionManager;
 
     /**
-     * Конструктор команды.
-     * @param cm менеджер коллекции.
+     * Command constructor.
+     * @param cm the collection manager.
      */
     public Exit(CollectionManager cm) {
         this.collectionManager = cm;
